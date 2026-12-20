@@ -509,13 +509,6 @@
     return t.priceFrom == null ? "Solicitar tarifa actual" : "Desde " + localizedMoney(t.priceFrom, t.priceCurrency);
   }
 
-  function tourContextLabel(t) {
-    if (t.category === "Aventura") return "Aventura guiada";
-    if (t.category === "Cultural") return "Historia local";
-    if (t.category === "Ica / Huacachina") return "Desierto y oasis";
-    return "Mar y naturaleza";
-  }
-
   function findTour(id) {
     return TOURS.find(function (t) { return t.id === id; });
   }
@@ -539,7 +532,6 @@
           </div>
           <div class="tour-card__signals">
             <span class="tour-card__meta">${t.category}</span>
-            <span class="tour-card__context">${tourContextLabel(t)}</span>
           </div>
           <span class="tour-card__schedule">Horario informado: ${t.schedule}</span>
           <p class="text-muted" style="font-size:14px;">${t.short}</p>

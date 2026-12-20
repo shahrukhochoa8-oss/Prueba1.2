@@ -1121,13 +1121,6 @@ textarea {
   gap: var(--sp-8);
 }
 
-.tour-card__context {
-  color: var(--color-paracas-sea);
-  font-size: 12px;
-  font-weight: 800;
-  text-align: right;
-}
-
 .tour-card__schedule {
   display: block;
   margin-top: var(--sp-8);
@@ -1138,24 +1131,16 @@ textarea {
 
 #featuredTours .tour-card:first-child {
   position: relative;
-  border-color: rgba(245, 184, 46, .72);
-  background: linear-gradient(180deg, #fffdf7 0%, #fff 42%);
+  border-color: #d9d9d9;
+  background: #fff;
+  box-shadow: none;
+  border-radius: var(--radius-card);
+  border-left: 1px solid #d9d9d9;
 }
 
 #featuredTours .tour-card:first-child::before {
-  content: "Experiencia local destacada";
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  z-index: 2;
-  padding: 5px 9px;
-  border-radius: var(--radius-pill);
-  background: var(--color-gold);
-  color: #1a160c;
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: .03em;
-  text-transform: uppercase;
+  content: none;
+  display: none;
 }
 
 .custom-itinerary-note {
@@ -1201,9 +1186,6 @@ textarea {
     align-items: flex-start;
   }
 
-  .tour-card__context {
-    max-width: 48%;
-  }
 }
 
 /* ---------- 28. REVEAL AL HACER SCROLL ---------- */
@@ -3218,78 +3200,6 @@ body.has-inline-whatsapp .fab-whatsapp {
   }
 }
 
-
-/* ---------- 24. REDESIGN POLISH ---------- */
-.h-app {
-  letter-spacing: -0.02em;
-}
-
-.h-card {
-  letter-spacing: -0.015em;
-}
-
-.h-section {
-  letter-spacing: -0.01em;
-}
-
-.hero__title {
-  letter-spacing: -0.02em;
-}
-
-.hero__scrim {
-  background: linear-gradient(180deg, rgba(17, 17, 17, .22) 0%, rgba(17, 17, 17, .14) 38%, rgba(17, 17, 17, .84) 100%);
-}
-
-.searchbar {
-  box-shadow: 0 12px 32px rgba(0, 0, 0, .18);
-}
-
-.section--dark {
-  background: #111111;
-  color: var(--color-white);
-  border-radius: var(--radius-card);
-}
-
-.section--dark .h-section {
-  color: var(--color-white);
-}
-
-.section--dark .split__list li::before {
-  background: rgba(245, 184, 46, .16);
-  color: var(--color-gold);
-}
-
-.tour-card__media img {
-  transition: transform .3s ease;
-}
-
-.experience-card {
-  transition: border-color .15s ease;
-}
-
-@media (hover:hover) {
-  .tour-card:hover .tour-card__media img {
-    transform: scale(1.04);
-  }
-
-  .experience-card:hover {
-    border-color: var(--color-gold);
-  }
-}
-
-@media (max-width:760px) {
-  .hero__scrim {
-    background: linear-gradient(180deg, rgba(17, 17, 17, .35) 0%, rgba(17, 17, 17, .45) 45%, rgba(17, 17, 17, .9) 100%);
-  }
-}
-
-@media (max-width:520px) {
-  .trustbar {
-    grid-template-columns: 1fr;
-    gap: var(--sp-16);
-  }
-}
-
 @media (max-width:760px) {
   .hero__scrim {
     background: linear-gradient(180deg, rgba(17, 17, 17, .35) 0%, rgba(17, 17, 17, .45) 45%, rgba(17, 17, 17, .9) 100%);
@@ -3545,14 +3455,13 @@ body.has-inline-whatsapp .fab-whatsapp {
 }
 
 #featuredTours .tour-card:first-child {
-  border-radius: 16px 4px 16px 4px;
-  border-left: 4px solid var(--color-paracas-clay);
+  border-radius: var(--radius-card);
+  border-left: 1px solid #d9d9d9;
 }
 
 #featuredTours .tour-card:first-child::before {
-  background: var(--color-paracas-clay);
-  color: #fff;
-  border-radius: 6px;
+  content: none;
+  display: none;
 }
 
 .local-promise__points strong {
