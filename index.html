@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alpha Travel Paracas — Islas Ballestas y tours en Paracas, Ica</title>
+  <meta name="description"
+    content="Agencia de turismo en El Chaco, Paracas. Tours a Islas Ballestas, Reserva Nacional de Paracas, Huacachina, Cañón de los Perdidos y más.">
+  <meta name="google-reviews-api-url" content="">
+  <meta property="og:title" content="Alpha Travel Paracas — Tours en Paracas e Ica">
+  <meta property="og:description" content="Reserva Islas Ballestas, Huacachina, Reserva Nacional de Paracas y más tours desde El Chaco.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/hero-ballestas.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="lion-mark.png">
+  <link rel="stylesheet" href="styles.css?v=19">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "Alpha Travel Paracas",
+    "description": "Agencia de turismo receptivo en El Chaco, Paracas, especializada en experiencias seguras, personalizadas y guiadas localmente.",
+    "telephone": "+51 962 373 105",
+    "email": "reservas@alphatravelparacas.pe",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Alberto Tataje, Mz D Lt 6, El Chaco",
+      "addressLocality": "Paracas",
+      "addressRegion": "Ica",
+      "addressCountry": "PE"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -13.8312918,
+      "longitude": -76.2467733
+    },
+    "areaServed": ["Paracas", "Ica", "Perú"]
+  }
+  </script>
+</head>
+
+<body>
+
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress__bar" id="scrollProgressBar"></span>
+  </div>
+
+  <!-- ======================= NAV ======================= -->
+  <header class="topnav">
+    <div class="container topnav__row">
+      <a href="#inicio" class="brand" data-link>
+        <img src="lion-mark.png" alt="León de Alpha Travel" class="brand__mark">
+        <span class="brand__text">Alpha Travel<small>AGENCIA DE TURISMO · PARACAS</small></span>
+      </a>
+
+      <nav class="navlinks" id="navlinks">
+        <a href="#inicio" data-link data-view-link="inicio">Inicio</a>
+        <a href="#tours" data-link data-view-link="tours">Catálogo</a>
+        <a href="#nosotros" data-link data-view-link="nosotros">Nosotros</a>
+        <a href="#blog" data-link data-view-link="blog">Blog</a>
+        <a href="#contacto" data-link data-view-link="contacto">Contacto</a>
+        <label class="language-switch">
+          <span class="sr-only">Idioma</span>
+          <select id="languageSelect" aria-label="Cambiar idioma">
+            <option value="es" lang="es" selected>Español</option>
+            <option value="en" lang="en">English</option>
+            <option value="qu" lang="qu-PE">Quechua sureño · en revisión</option>
+          </select>
+        </label>
+      </nav>
+
+      <div class="topnav__actions">
+        <a href="#tours" data-link class="btn btn-gold btn-sm">Ver catálogo</a>
+        <button class="navtoggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navlinks"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======================= INICIO ======================= -->
+    <section class="view" id="view-inicio" data-view="inicio">
+      <div class="container">
+
+        <div class="hero">
+          <img class="hero__bg" data-hero-image src="img/hero-ballestas.jpg"
+            alt="Lancha turística saliendo hacia las Islas Ballestas en Paracas">
+          <div class="hero__scrim"></div>
+          <div class="hero__content">
+            <span class="hero__badge">DIRCETUR Ica · desde 2022</span>
+            <h1 class="hero__title">El Chaco, Paracas te espera en lancha</h1>
+            <p class="hero__subtitle">Tours diarios a Islas Ballestas, la Reserva Nacional de Paracas, Huacachina y más.
+              Consulta los horarios disponibles para cada experiencia.</p>
+
+            <p class="hero__local-note">Atención personalizada · guías locales · itinerarios a tu medida</p>
+            <form class="searchbar" id="heroSearchForm">
+              <div class="searchbar__field">
+                <label for="hs-tour">Tour</label>
+                <select id="hs-tour" name="tour"></select>
+              </div>
+              <div class="searchbar__field">
+                <label for="hs-fecha">Fecha</label>
+                <input type="date" id="hs-fecha" name="fecha">
+              </div>
+              <div class="searchbar__field">
+                <label for="hs-pax">Pasajeros</label>
+                <input type="number" id="hs-pax" name="pax" min="1" step="1" required placeholder="Ej. 2">
+              </div>
+              <button type="submit" class="searchbar__submit" aria-label="Buscar"><span
+                  class="searchbar__submit-label">Buscar tour</span>→</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="trustbar">
+          <div class="trustbar__item">
+            <span class="trustbar__icon" role="img" aria-label="Agencia registrada" data-tooltip="Registro oficial DIRCETUR Ica"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5" />
+              </svg></span>
+            <div><strong>Agencia registrada</strong><span>DIRCETUR Ica, operando desde 2022</span></div>
+          </div>
+          <div class="trustbar__item">
+            <span class="trustbar__icon" role="img" aria-label="Embarcación moderna" data-tooltip="Doble motor, sombra y capacidad para 40 pasajeros"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+                <path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76" />
+                <path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" />
+                <path d="M12 10v4" />
+                <path d="M12 2v3" />
+              </svg></span>
+            <div><strong>Embarcación moderna</strong><span>Doble motor, sombra, 40 pasajeros</span></div>
+          </div>
+          <div class="trustbar__item">
+            <span class="trustbar__icon" role="img" aria-label="Seguridad primero" data-tooltip="Chaleco, botiquín y SOAT vigente"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                <path d="m9 12 2 2 4-4" />
+              </svg></span>
+            <div><strong>Seguridad primero</strong><span>Chaleco salvavidas, botiquín y SOAT</span></div>
+          </div>
+          <div class="trustbar__item">
+            <span class="trustbar__icon" role="img" aria-label="Permiso vigente" data-tooltip="Permiso de operación de Capitanía de Puerto de Pisco"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <circle cx="12" cy="12" r="4" />
+                <line x1="4.93" y1="4.93" x2="9.17" y2="9.17" />
+                <line x1="14.83" y1="14.83" x2="19.07" y2="19.07" />
+                <line x1="14.83" y1="9.17" x2="19.07" y2="4.93" />
+                <line x1="4.93" y1="19.07" x2="9.17" y2="14.83" />
+              </svg></span>
+            <div><strong>Permiso vigente</strong><span>Capitanía de Puerto de Pisco</span></div>
+          </div>
+        </div>
+
+        <section class="local-promise" aria-label="La forma de viajar con Alpha Travel">
+          <div>
+            <span class="eyebrow">LA FORMA ALPHA TRAVEL</span>
+            <h2 class="h-section">Tu viaje empieza con orientación local</h2>
+            <p class="text-muted">Te ayudamos a elegir el ritmo, combinar experiencias y entender qué incluye cada salida antes de reservar.</p>
+          </div>
+          <div class="local-promise__points">
+            <span><strong>01</strong> Atención personalizada</span>
+            <span><strong>02</strong> Guías locales expertos</span>
+            <span><strong>03</strong> Cultura y fauna con respeto</span>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section__head">
+            <h2 class="h-section">Tours más reservados</h2>
+            <a href="#tours" data-link class="text-muted" style="font-weight:600;">Ver todos los tours →</a>
+          </div>
+          <div class="tour-grid" id="featuredTours"></div>
+        </section>
+
+        <section class="section section--cloud section--rounded">
+          <div class="container section__inner">
+            <h2 class="h-section">Elige tu tipo de experiencia</h2>
+            <div class="experience-grid mt-16">
+              <div class="experience-card"><span class="experience-card__icon" aria-hidden="true"><svg width="20"
+                    height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg></span><strong>Fauna marina</strong><span class="text-muted">Lobos marinos, pingüinos de
+                  Humboldt y aves guaneras.</span></div>
+              <div class="experience-card"><span class="experience-card__icon" aria-hidden="true"><svg width="20"
+                    height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m8 3 4 8 5-5 5 15H2L8 3z" />
+                  </svg></span><strong>Desierto y dunas</strong><span class="text-muted">Buggys, sandboard y el oasis de
+                  Huacachina.</span></div>
+              <div class="experience-card"><span class="experience-card__icon" aria-hidden="true"><svg width="20"
+                    height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 21h18" />
+                    <path d="M5 21V7l8-4v18" />
+                    <path d="M19 21V11l-6-4" />
+                    <path d="M9 9v.01" />
+                    <path d="M9 12v.01" />
+                    <path d="M9 15v.01" />
+                    <path d="M9 18v.01" />
+                  </svg></span><strong>Cultura e historia</strong><span class="text-muted">Tambo Colorado y la cultura
+                  Paracas.</span></div>
+              <div class="experience-card"><span class="experience-card__icon" aria-hidden="true"><svg width="20"
+                    height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="4" />
+                    <path d="M12 2v2" />
+                    <path d="M12 20v2" />
+                    <path d="m4.93 4.93 1.41 1.41" />
+                    <path d="m17.66 17.66 1.41 1.41" />
+                    <path d="M2 12h2" />
+                    <path d="M20 12h2" />
+                    <path d="m6.34 17.66-1.41 1.41" />
+                    <path d="m19.07 4.93-1.41 1.41" />
+                  </svg></span><strong>Full day</strong><span class="text-muted">Paracas y Oasis Costa Rica en un solo
+                  día.</span></div>
+            </div>
+            <h3 class="h-card mt-24">¿Con quién viajas?</h3>
+            <div class="audience-grid mt-16">
+              <div class="experience-card">
+                <span class="experience-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></span>
+                <strong>En pareja</strong><span class="text-muted">Coordina una salida y el ritmo del viaje con el equipo.</span>
+              </div>
+              <div class="experience-card">
+                <span class="experience-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M2 20v-1a7 7 0 0 1 14 0v1"/><path d="M16 5.5a3 3 0 0 1 0 5.8"/><path d="M18 14a5 5 0 0 1 4 5v1"/></svg></span>
+                <strong>En familia</strong><span class="text-muted">Consulta horarios y condiciones adecuados para tu grupo.</span>
+              </div>
+              <div class="experience-card">
+                <span class="experience-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+                <strong>Con amigos</strong><span class="text-muted">Combina mar, desierto y aventura según disponibilidad.</span>
+              </div>
+              <div class="experience-card">
+                <span class="experience-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 12h18"/><path d="M10 12v2h4v-2"/></svg></span>
+                <strong>Grupos y empresas</strong><span class="text-muted">Consulta con la agencia opciones para coordinar a tu grupo.</span>
+              </div>
+              <div class="experience-card">
+                <span class="experience-card__icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="5" r="2"/><path d="m9 7-1 6-3 5"/><path d="m8 10 5 2 2 7"/><path d="M19 9v12"/></svg></span>
+                <strong>Personas mayores</strong><span class="text-muted">Consulta por itinerarios y condiciones adecuados para tu viaje.</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--dark">
+          <div class="container section__inner">
+            <div class="split">
+              <img src="img/por-que-alpha.jpg" alt="Grupo de turistas en lancha frente a las Islas Ballestas"
+                loading="lazy" decoding="async"
+                onerror="this.src='https://images.unsplash.com/photo-1734793807355-4ceac519e366?fm=jpg&q=70&w=900&auto=format&fit=crop'">
+              <div>
+                <h2 class="h-section">¿Por qué viajar con Alpha Travel?</h2>
+                <ul class="split__list">
+                  <li>Agencia registrada en DIRCETUR Ica, operando desde 2022.</li>
+                  <li>Lanchas con doble motor fuera de borda y zona de sombra para 40 pasajeros.</li>
+                  <li>Chaleco salvavidas obligatorio, botiquín a bordo y SOAT vigente.</li>
+                  <li>Permiso de operación de la Capitanía de Puerto de Pisco.</li>
+                  <li>Horarios diarios según el tour, con salidas desde Paracas.</li>
+                </ul>
+              </div>
+            </div>
+        </section>
+
+        <section class="section section--mist section--rounded">
+          <div class="container section__inner reviews-section">
+            <p class="eyebrow reviews-section__eyebrow">Reseñas resumidas de Google Maps</p>
+            <h2 class="h-section">Lo que cuentan los viajeros</h2>
+            <div class="review-summary">
+              <div class="review-summary__rating">
+                <strong id="reviewAverage">4.9</strong>
+                <span id="reviewAverageStars" aria-label="Calificación promedio de 4.9 sobre 5">★★★★★</span>
+              </div>
+              <div class="review-summary__copy">
+                <strong>Calificación de referencia en Google</strong>
+                <span id="reviewTotal">7 reseñas resumidas · consulta Google Maps para ver las actuales</span>
+              </div>
+              <a href="https://maps.app.goo.gl/FSVmR3XsRSxyQjSi8" target="_blank" rel="noopener noreferrer">
+                Ver reseñas originales
+              </a>
+            </div>
+              <p class="review-status" id="reviewStatus" role="status" aria-live="polite" hidden></p>
+            <div class="review-carousel mt-24" id="reviewCarousel" role="region" aria-label="Reseñas de viajeros"
+              aria-roledescription="carrusel">
+              <div class="review-carousel__viewport">
+                <div class="review-grid" id="reviewGrid"></div>
+              </div>
+            </div>
+            <div class="review-carousel__controls" role="group" aria-label="Controles de reseñas">
+              <button class="icon-btn review-carousel__arrow" id="reviewPrev" type="button" aria-label="Grupo anterior"
+                disabled>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m15 18-6-6 6-6" />
+                </svg>
+              </button>
+              <div class="review-carousel__dots" id="reviewDots" role="group" aria-label="Elegir grupo de reseñas"></div>
+              <span class="review-carousel__count" id="reviewCount"></span>
+              <button class="icon-btn review-carousel__arrow" id="reviewNext" type="button" aria-label="Siguiente grupo"
+                disabled>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m9 18 6-6-6-6" />
+                </svg>
+              </button>
+              <button class="review-carousel__autoplay" id="reviewAutoplay" type="button" aria-pressed="false" hidden>
+                Reproducir
+              </button>
+            </div>
+            <div class="review-location">
+              <div class="review-location__copy">
+                <strong>Visítanos en El Chaco</strong>
+                <span>Alberto Tataje, Mz D Lt 6, El Chaco, Paracas</span>
+              </div>
+              <a class="btn btn-gold btn-sm" href="https://maps.app.goo.gl/FSVmR3XsRSxyQjSi8" target="_blank"
+                rel="noopener noreferrer">Cómo llegar</a>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </section>
+
+    <!-- ======================= TOURS ======================= -->
+    <section class="view" id="view-tours" data-view="tours">
+      <div class="container">
+        <div class="view-banner">
+          <h1 class="h-app">Catálogo de tours en Paracas e Ica</h1>
+          <p class="text-body text-muted mt-8">Quince opciones para conocer el mar, el desierto y la historia de la región. Algunas tienen detalles por confirmar.</p>
+        </div>
+
+        <div class="filterbar">
+          <div class="filterbar__pills" id="filterPills" role="group" aria-label="Filtrar tours por categoría">
+            <button class="filter-pill is-active" data-filter="Todos" aria-pressed="true">Todos</button>
+            <button class="filter-pill" data-filter="Paracas" aria-pressed="false">Paracas</button>
+            <button class="filter-pill" data-filter="Aventura" aria-pressed="false">Aventura</button>
+            <button class="filter-pill" data-filter="Ica / Huacachina" aria-pressed="false">Ica / Huacachina</button>
+            <button class="filter-pill" data-filter="Cultural" aria-pressed="false">Cultural</button>
+          </div>
+          <span class="filterbar__count" id="filterCount" role="status" aria-live="polite"></span>
+        </div>
+
+        <div class="tour-grid" id="toursCatalog"></div>
+
+      </div>
+    </section>
+
+    <!-- ======================= DETALLE DE TOUR ======================= -->
+    <section class="view" id="view-tour-detalle" data-view="tour-detalle">
+      <div class="container">
+        <button class="view-banner__back btn-sm" id="backToTours"
+          style="background:none;border:none;padding:var(--sp-24) 0 0;">← Volver al catálogo</button>
+        <div id="tourDetailContent"></div>
+      </div>
+    </section>
+
+    <!-- ======================= RESERVA ======================= -->
+    <section class="view" id="view-reserva" data-view="reserva">
+      <div class="container">
+        <div class="view-banner">
+          <h1 class="h-app">Tu reserva</h1>
+          <p class="text-body text-muted mt-8">Revisa tus tours y prueba el flujo de pago. Esta demostración no cobra ni confirma reservas.</p>
+        </div>
+
+        <div class="stepper" id="bookingStepper" role="group" aria-label="Progreso de la reserva de demostración">
+          <div class="stepper__step is-active" data-step="1" aria-current="step">
+            <span class="stepper__num">01</span><span class="stepper__label">Tu selección</span>
+          </div>
+          <div class="stepper__line"></div>
+          <div class="stepper__step" data-step="2">
+            <span class="stepper__num">02</span><span class="stepper__label">Tus datos</span>
+          </div>
+          <div class="stepper__line"></div>
+          <div class="stepper__step" data-step="3">
+            <span class="stepper__num">03</span><span class="stepper__label">Pago demo</span>
+          </div>
+          <div class="stepper__line"></div>
+          <div class="stepper__step" data-step="4">
+            <span class="stepper__num">04</span><span class="stepper__label">Confirmación</span>
+          </div>
+        </div>
+        <p class="sr-only" id="bookingProgressStatus" role="status" aria-live="polite" aria-atomic="true"></p>
+
+        <div class="booking-grid">
+          <div>
+            <div class="form-card">
+              <h3 class="h-section">01 · Tours elegidos</h3>
+              <ul id="tourChecklist" class="booking-tour-list" aria-live="polite"></ul>
+              <div class="add-tour-control">
+                <button class="btn btn-outline btn-sm" id="showAddTour" type="button" aria-expanded="false"
+                  aria-controls="addTourPanel" aria-describedby="tourSelectionError">+ Agregar otro tour</button>
+                <div class="add-tour-panel" id="addTourPanel" hidden>
+                  <label for="addTourSelect">Selecciona un tour</label>
+                  <select id="addTourSelect">
+                    <option value="">Elige un tour del catálogo</option>
+                  </select>
+                  <div class="add-tour-actions">
+                    <button class="btn btn-gold btn-sm" id="addTourConfirm" type="button" disabled>Agregar</button>
+                    <button class="btn btn-outline btn-sm" id="cancelAddTour" type="button">Cancelar</button>
+                  </div>
+                </div>
+              </div>
+              <p class="tour-selection-error" id="tourSelectionError" role="alert" hidden></p>
+            </div>
+
+            <div class="form-card">
+              <h3 class="h-section">Fecha y pasajeros</h3>
+              <div class="field-row">
+                <div class="field">
+                  <label for="bk-fecha">Fecha del tour</label>
+                  <input type="date" id="bk-fecha" required aria-describedby="bk-fecha-error">
+                  <span class="field-error" id="bk-fecha-error" role="alert" hidden></span>
+                </div>
+                <div class="field"><label for="bk-recogida">Punto de recojo</label>
+                  <select id="bk-recogida">
+                    <option>Oficina de la agencia en Paracas</option>
+                    <option>Hotel en Paracas</option>
+                    <option>Terminal de buses en Paracas</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field"><label for="bk-adultos">Adultos</label><input type="number" id="bk-adultos" min="1"
+                    step="1" value="2" required></div>
+                <div class="field"><label for="bk-ninos">Niños (5 a 16 años)</label><input type="number" id="bk-ninos"
+                    min="0" step="1" value="0" required></div>
+              </div>
+            </div>
+
+            <div class="form-card">
+              <h3 class="h-section">02 · Tus datos de contacto</h3>
+              <div class="field-row">
+                <div class="field"><label for="bk-nombre">Nombre completo</label><input type="text" id="bk-nombre"
+                    placeholder="Nombre y apellido" autocomplete="name" maxlength="100" required
+                    aria-describedby="bk-nombre-error">
+                  <span class="field-error" id="bk-nombre-error" role="alert" hidden></span>
+                </div>
+                <div class="field"><label for="bk-whatsapp">WhatsApp</label><input type="tel" id="bk-whatsapp"
+                    placeholder="+51 9XX XXX XXX" autocomplete="tel" inputmode="tel" required
+                    aria-describedby="bk-whatsapp-error">
+                  <span class="field-error" id="bk-whatsapp-error" role="alert" hidden></span>
+                </div>
+              </div>
+              <div class="field"><label for="bk-correo">Correo (opcional)</label><input type="email" id="bk-correo"
+                  placeholder="tu@correo.com"></div>
+              <div class="data-consent">
+                <div class="consent-option">
+                  <input type="checkbox" id="bk-privacy-consent" required aria-describedby="bk-privacy-error">
+                  <div>
+                    <label for="bk-privacy-consent">Autorizo a Alpha Travel Paracas a usar mis datos para responder esta solicitud y coordinar mi reserva.</label>
+                    <button class="consent-link" type="button" data-open-privacy="bookingPrivacyNotice"
+                      aria-controls="bookingPrivacyNotice" aria-expanded="false">Leer el aviso de privacidad</button>
+                  </div>
+                </div>
+                <p class="field-error" id="bk-privacy-error" role="alert" hidden></p>
+                <label class="consent-option">
+                  <input type="checkbox" id="bk-marketing-consent">
+                  <span>Acepto recibir promociones y novedades por WhatsApp. Es opcional y puedo retirar mi autorización.</span>
+                </label>
+                <details class="privacy-notice" id="bookingPrivacyNotice">
+                  <summary>Información sobre el uso de tus datos</summary>
+                  <p>Alpha Travel Paracas usará tu nombre, teléfono o WhatsApp, correo (si lo proporcionas) y datos del viaje para atender esta solicitud y coordinar la reserva. Esta página no envía los datos automáticamente: al abrir WhatsApp podrás revisar el mensaje y decidir si lo envías. Si lo envías, WhatsApp también tratará tus datos según sus propias condiciones.</p>
+                  <p>No usaremos tus datos para promociones salvo que marques la autorización opcional. Puedes solicitar acceso, rectificación, cancelación u oposición, o retirar tu autorización, escribiendo a <a href="mailto:reservas@alphatravelparacas.pe">reservas@alphatravelparacas.pe</a>. Los datos se conservarán solo durante el tiempo necesario para atender la solicitud y cumplir obligaciones aplicables.</p>
+                </details>
+              </div>
+            </div>
+
+            <div class="form-card">
+              <h3 class="h-section" id="paymentPreferenceTitle">Elige cómo pagar</h3>
+              <div class="payment-demo-notice" id="paymentPreferenceHelp" role="note">
+                <strong>Modo demostración</strong>
+                <span>No se hará ningún cobro ni se enviarán datos. No ingreses información bancaria real.</span>
+              </div>
+              <div class="pay-options" id="payOptions" role="radiogroup" aria-labelledby="paymentPreferenceTitle" aria-describedby="paymentPreferenceHelp">
+                <label class="pay-option is-selected" data-pay="izipay">
+                  <span class="pay-option__brand pay-option__brand--izipay" aria-hidden="true"><img src="img/payments/izipay.png" alt=""></span>
+                  <div><strong>Izipay · Tarjeta</strong>
+                    <div class="text-muted" style="font-size:13px;">Vista de prueba, sin ingresar tarjeta</div>
+                  </div>
+                  <input type="radio" name="pay" value="izipay" checked style="margin-left:auto;">
+                </label>
+                <label class="pay-option" data-pay="yape">
+                  <span class="pay-option__brand" aria-hidden="true"><img src="img/payments/yape.png" alt=""></span>
+                  <div><strong>Yape / Plin / Agora</strong>
+                    <div class="text-muted" style="font-size:13px;">Simulación sin QR de cobro real</div>
+                  </div>
+                  <input type="radio" name="pay" value="yape" style="margin-left:auto;">
+                </label>
+                <label class="pay-option" data-pay="transferencia">
+                  <span class="pay-option__icon pay-transfer" aria-hidden="true"><img src="img/payments/bank-transfer.svg" alt=""></span>
+                  <div><strong>Transferencia bancaria</strong>
+                    <div class="text-muted" style="font-size:13px;">Los datos reales no se muestran en esta demo</div>
+                  </div>
+                  <input type="radio" name="pay" value="transferencia" style="margin-left:auto;">
+                </label>
+                <label class="pay-option" data-pay="efectivo">
+                  <span class="pay-option__icon pay-cash" aria-hidden="true"><img src="img/payments/cash.svg" alt=""></span>
+                  <div><strong>Efectivo en agencia</strong>
+                    <div class="text-muted" style="font-size:13px;">Simula pago presencial, sin reservar ni cobrar</div>
+                  </div>
+                  <input type="radio" name="pay" value="efectivo" style="margin-left:auto;">
+                </label>
+                <label class="pay-option" data-pay="whatsapp">
+                  <span class="pay-option__brand pay-option__brand--whatsapp" aria-hidden="true"><img src="img/payments/whatsapp.svg" alt=""></span>
+                  <div><strong>Coordinar por WhatsApp</strong>
+                    <div class="text-muted" style="font-size:13px;">Sin pago ahora; consulta disponibilidad</div>
+                  </div>
+                  <input type="radio" name="pay" value="whatsapp" style="margin-left:auto;">
+                </label>
+              </div>
+
+              <details class="policy">
+                <summary>Políticas de cancelación</summary>
+                <p>Las condiciones de cancelación, cambios y reembolsos deben confirmarse con Alpha Travel antes de pagar.</p>
+              </details>
+            </div>
+          </div>
+
+          <div>
+            <div class="summary-card">
+              <h3 class="h-section">Resumen de tu reserva</h3>
+              <div id="summaryTours" class="mt-16" aria-live="polite"></div>
+              <p class="booking-estimate-note" id="bookingEstimateNote" hidden></p>
+              <div class="price-card__divider"></div>
+              <div class="price-card__row"><span>Base referencial por viajero</span><span id="sumSubtotal">—</span></div>
+              <div class="price-card__row"><span>Tasas y entradas</span><span id="sumImpuesto">—</span>
+              </div>
+              <div class="price-card__divider"></div>
+              <div class="price-card__total"><span>Estimado de tours (sin tasas)</span><span id="sumTotal" aria-live="polite" aria-atomic="true">—</span></div>
+              <button class="btn btn-gold btn-block mt-16" id="btnConfirmarReserva">Continuar al pago demo</button>
+              <a href="#" id="btnWhatsappReserva" target="_blank" class="btn btn-whatsapp btn-block mt-8">Consultar
+                disponibilidad por WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================= NOSOTROS ======================= -->
+    <section class="view" id="view-nosotros" data-view="nosotros">
+      <div class="container">
+        <div class="view-banner">
+          <h1 class="h-app">Sobre Alpha Travel Paracas</h1>
+          <p class="text-body text-muted mt-8">Agencia de viajes registrada en DIRCETUR Ica, operando en El Chaco desde
+            2022.</p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card"><strong>2022</strong><span>Año de inicio</span></div>
+          <div class="stat-card"><strong>15</strong><span>Opciones en catálogo</span></div>
+          <div class="stat-card"><strong>40</strong><span>Pasajeros por lancha</span></div>
+          <div class="stat-card"><strong>1 a 1</strong><span>Atención personalizada</span></div>
+        </div>
+
+        <section class="section">
+          <div class="split">
+            <img src="img/por-que-alpha.jpg" alt="Lancha de Alpha Travel navegando en el mar de Paracas"
+                loading="lazy" decoding="async"
+                onerror="this.src='https://images.unsplash.com/photo-1673878391998-50a50a51977b?fm=jpg&q=70&w=900&auto=format&fit=crop'">
+              <div>
+                <h2 class="h-section">Nuestra historia</h2>
+                <p class="text-body mt-8">Alpha Travel Paracas nació en El Chaco en 2022 con una lancha y un objetivo
+                  claro: mostrar las Islas Ballestas con seguridad y calidez humana. Hoy sumamos tours por toda la
+                  Reserva
+                  Nacional de Paracas, el desierto de Ica y los sitios arqueológicos de la zona.</p>
+                <h2 class="h-section mt-24">Misión</h2>
+                <p class="text-body mt-8">Conectar a los viajeros con la cultura, la historia y la naturaleza del Perú
+                  mediante experiencias seguras, bien organizadas y guiadas por gente de la zona.</p>
+                <h2 class="h-section mt-24">Visión</h2>
+                <p class="text-body mt-8">Ser una agencia líder y referente en Paracas, reconocida por crear paquetes turísticos únicos con innovación, calidad y atención a las necesidades de cada viajero.</p>
+              </div>
+            </div>
+        </section>
+
+        <section class="section section--cloud section--rounded">
+          <div class="container section__inner">
+            <h2 class="h-section">Equipo humano</h2>
+            <div class="team-grid">
+              <div class="team-card"><span class="team-card__avatar">GG</span>
+                <div><strong>Gerencia General</strong>
+                  <div class="text-muted" style="font-size:13px;">Operaciones y relación con DIRCETUR Ica</div>
+                </div>
+              </div>
+              <div class="team-card"><span class="team-card__avatar">AR</span>
+                <div><strong>Administración y Reservas</strong>
+                  <div class="text-muted" style="font-size:13px;">Atención a pasajeros y coordinación de salidas</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2 class="h-section">Nuestros valores</h2>
+          <div class="values-grid">
+            <div class="value-card">
+              <span class="value-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <strong>Seguridad</strong>
+              <p class="text-muted mt-8" style="font-size:14px;">Chaleco salvavidas, botiquín y SOAT en cada salida.</p>
+            </div>
+            <div class="value-card">
+              <span class="value-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16c3-1 5-4 7-8 2 4 4 7 7 8"/><path d="M7 17h10"/><path d="M12 4c1.5 2 2.5 4 2.5 6"/></svg></span>
+              <strong>Respeto por la fauna</strong>
+              <p class="text-muted mt-8" style="font-size:14px;">Distancia prudente de lobos marinos y aves guaneras.
+              </p>
+            </div>
+            <div class="value-card">
+              <span class="value-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <strong>Puntualidad</strong>
+              <p class="text-muted mt-8" style="font-size:14px;">Horarios de salida coordinados según el tour.</p>
+            </div>
+            <div class="value-card">
+              <span class="value-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8A8.5 8.5 0 0 1 8.7 4a8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.4Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg></span>
+              <strong>Trato cercano</strong>
+              <p class="text-muted mt-8" style="font-size:14px;">Atención personalizada antes, durante y después del
+                tour.</p>
+            </div>
+            <div class="value-card">
+              <span class="value-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span>
+              <strong>Transparencia</strong>
+              <p class="text-muted mt-8" style="font-size:14px;">Precios y condiciones claras desde la reserva.</p>
+            </div>
+            <div class="value-card">
+              <span class="value-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 15 5l4 .5.5 4 2.5 2.5-2.5 3-.5 4-4 .5-3 2.5-3-2.5-4-.5-.5-4L2 12l2.5-2.5.5-4L9 5l3-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <strong>Formalidad</strong>
+              <p class="text-muted mt-8" style="font-size:14px;">Agencia registrada en DIRCETUR Ica desde 2022.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ======================= BLOG ======================= -->
+    <section class="view" id="view-blog" data-view="blog">
+      <div class="container">
+        <div class="view-banner">
+          <h1 class="h-app">Consejos para tu viaje a Paracas</h1>
+          <p class="text-body text-muted mt-8">Guías rápidas antes de salir a navegar o cruzar el desierto.</p>
+        </div>
+        <div class="blog-grid mt-24" id="blogGrid"></div>
+      </div>
+    </section>
+
+    <!-- ======================= CONTACTO ======================= -->
+    <section class="view" id="view-contacto" data-view="contacto">
+      <div class="container">
+        <div class="view-banner">
+          <h1 class="h-app">Contáctanos</h1>
+          <p class="text-body text-muted mt-8">Escríbenos y coordinamos tu salida desde El Chaco.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="form-card mt-0">
+            <h3 class="h-section">Envíanos un mensaje por WhatsApp</h3>
+            <div class="field mt-16"><label for="ct-nombre">Nombre</label><input type="text" id="ct-nombre"
+                placeholder="Tu nombre"></div>
+            <div class="field mt-16"><label for="ct-asunto">Tour de interés</label>
+              <select id="ct-asunto"></select>
+            </div>
+            <div class="field mt-16"><label for="ct-mensaje">Mensaje</label><input type="text" id="ct-mensaje"
+                placeholder="Cuéntanos qué necesitas"></div>
+            <div class="data-consent">
+              <div class="consent-option">
+                <input type="checkbox" id="ct-privacy-consent" required aria-describedby="ct-privacy-error">
+                <div>
+                  <label for="ct-privacy-consent">Autorizo a Alpha Travel Paracas a usar mis datos para responder este mensaje.</label>
+                  <button class="consent-link" type="button" data-open-privacy="contactPrivacyNotice"
+                    aria-controls="contactPrivacyNotice" aria-expanded="false">Leer el aviso de privacidad</button>
+                </div>
+              </div>
+              <p class="field-error" id="ct-privacy-error" role="alert" hidden></p>
+              <label class="consent-option">
+                <input type="checkbox" id="ct-marketing-consent">
+                <span>Acepto recibir promociones y novedades por WhatsApp. Es opcional y puedo retirar mi autorización.</span>
+              </label>
+              <details class="privacy-notice" id="contactPrivacyNotice">
+                <summary>Información sobre el uso de tus datos</summary>
+                <p>Alpha Travel Paracas usará tu nombre, teléfono o WhatsApp y el contenido del mensaje para atender esta consulta. Esta página no envía los datos automáticamente: al abrir WhatsApp podrás revisar el mensaje y decidir si lo envías. Si lo envías, WhatsApp también tratará tus datos según sus propias condiciones.</p>
+                <p>No usaremos tus datos para promociones salvo que marques la autorización opcional. Puedes solicitar acceso, rectificación, cancelación u oposición, o retirar tu autorización, escribiendo a <a href="mailto:reservas@alphatravelparacas.pe">reservas@alphatravelparacas.pe</a>. Los datos se conservarán solo durante el tiempo necesario para atender la consulta y cumplir obligaciones aplicables.</p>
+              </details>
+            </div>
+            <button class="btn btn-whatsapp btn-block mt-16" id="btnContactoWhatsapp">Enviar por WhatsApp</button>
+          </div>
+
+          <div>
+            <div class="contact-info">
+              <div class="contact-info__item"><span class="contact-info__icon" aria-hidden="true"><svg width="18"
+                    height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg></span>
+                <div><strong>Oficina central</strong>
+                  <div class="text-muted">Alberto Tataje, Mz D Lt 6, El Chaco, Paracas</div>
+                </div>
+              </div>
+              <div class="contact-info__item"><span class="contact-info__icon" aria-hidden="true"><svg width="18"
+                    height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                  </svg></span>
+                <div><strong>WhatsApp</strong>
+                  <div class="text-muted">+51 962 373 105</div>
+                </div>
+              </div>
+              <div class="contact-info__item"><span class="contact-info__icon" aria-hidden="true"><svg width="18"
+                    height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg></span>
+                <div><strong>Correo</strong>
+                  <div class="text-muted">reservas@alphatravelparacas.pe</div>
+                </div>
+              </div>
+              <div class="contact-info__item"><span class="contact-info__icon" aria-hidden="true"><svg width="18"
+                    height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg></span>
+                <div><strong>Salidas</strong>
+                  <div class="text-muted">Horarios diarios según el tour; consulta disponibilidad.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="map-embed">
+              <iframe src="https://www.google.com/maps?q=-13.8312918,-76.2467733&output=embed" loading="lazy"
+                title="Mapa de Alpha Travel en Alberto Tataje, Mz D Lt 6, El Chaco, Paracas"></iframe>
+            </div>
+
+            <div class="social-row">
+              <a class="icon-btn" href="https://maps.app.goo.gl/FSVmR3XsRSxyQjSi8" target="_blank"
+                rel="noopener noreferrer" aria-label="Ver ubicación de Alpha Travel en Google Maps"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></a>
+              <a class="icon-btn" href="https://instagram.com" target="_blank" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+              <a class="icon-btn" href="https://tiktok.com" target="_blank" aria-label="TikTok"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+              <a class="icon-btn" href="https://wa.me/51962373105" target="_blank" aria-label="WhatsApp"
+                style="background:var(--color-whatsapp);color:#fff;border-color:var(--color-whatsapp);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <div class="brand">
+            <img src="lion-mark.png" alt="León de Alpha Travel" class="brand__mark">
+            <span class="brand__text">Alpha Travel<small>AGENCIA DE TURISMO · PARACAS</small></span>
+          </div>
+          <p class="text-muted mt-16" style="font-size:14px;">Agencia de viajes en El Chaco, Paracas, Ica. Registrada en
+            DIRCETUR Ica desde 2022.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#inicio" data-link>Inicio</a></li>
+            <li><a href="#tours" data-link>Catálogo</a></li>
+            <li><a href="#nosotros" data-link>Nosotros</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="https://wa.me/51962373105" target="_blank">WhatsApp +51 962 373 105</a></li>
+            <li><a href="mailto:reservas@alphatravelparacas.pe">reservas@alphatravelparacas.pe</a></li>
+            <li><a href="#contacto" data-link>Alberto Tataje, Mz D Lt 6, El Chaco, Paracas</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Legales</h4>
+          <ul>
+            <li><a href="mailto:reservas@alphatravelparacas.pe?subject=Consulta%20sobre%20t%C3%A9rminos%20y%20condiciones">Términos y condiciones</a></li>
+            <li><a href="mailto:reservas@alphatravelparacas.pe?subject=Consulta%20sobre%20privacidad">Políticas de privacidad</a></li>
+            <li><a href="mailto:reservas@alphatravelparacas.pe?subject=Consulta%20sobre%20viaje%20y%20cancelaciones">Políticas de viaje y cancelaciones</a></li>
+            <li><a href="mailto:reservas@alphatravelparacas.pe?subject=Consulta%20sobre%20cookies">Política de cookies</a></li>
+          </ul>
+          <p class="footer__legal-note">Solicita los documentos vigentes a Alpha Travel.</p>
+        </div>
+      </div>
+      <p class="footer__legal-note">
+        Precios en soles son referenciales, calculados con el tipo de cambio de venta bancaria: S/ 3.474 por US$ 1 (SBS/BCRP, 17 dic. 2026).
+        <a href="https://estadisticas.bcrp.gob.pe/estadisticas/series/diarias/resultados/PD04640PD/html" target="_blank" rel="noopener noreferrer">Ver tipo de cambio BCRP</a>.
+        Confirma la tasa y el importe final con Alpha Travel.
+      </p>
+      <p class="footer__credits">
+        Fotos ilustrativas:
+        <a href="https://www.flickr.com/photos/60427212@N02/29618081376" target="_blank" rel="noopener noreferrer">Catamarán · Zandmotor (dominio público)</a>;
+        <a href="https://www.flickr.com/photos/88123769@N02/15676235624" target="_blank" rel="noopener noreferrer">parapente · Bernard Spragg (CC0)</a>;
+        <a href="https://www.flickr.com/photos/39891373@N07/3665468953" target="_blank" rel="noopener noreferrer">buceo · Ilse Reijs y Jan-Noud Hutten</a>,
+        <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>;
+        <a href="https://www.flickr.com/photos/40271931@N00/3344010623" target="_blank" rel="noopener noreferrer">cañón · Pedronet</a> y
+        <a href="https://www.flickr.com/photos/79721788@N00/19236382039" target="_blank" rel="noopener noreferrer">dunas · D-Stanley</a>,
+        <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>.
+      </p>
+      <p class="footer__template-note">Prototipo de presentación: textos, tarifas y fotografías son referenciales y se ajustarán con la información final de Alpha Travel.</p>
+      <div class="footer__bottom">
+        <span>© 2026 Alpha Travel Paracas. Agencia registrada en DIRCETUR Ica.</span>
+        <span>El Chaco, Paracas, Ica, Perú</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================= WHATSAPP FLOTANTE ======================= -->
+  <a class="fab-whatsapp" href="https://wa.me/51962373105" target="_blank" aria-label="Escríbenos por WhatsApp"><img src="img/payments/whatsapp.svg" alt="" aria-hidden="true"></a>
+
+  <!-- ======================= MODAL DE SOLICITUD ======================= -->
+  <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reservationModalTitle" tabindex="-1">
+      <span class="modal__icon" id="paymentDemoIcon" aria-hidden="true">03</span>
+      <span class="payment-demo-badge">SIMULACIÓN · SIN COBRO</span>
+      <h3 class="h-card mt-8" id="reservationModalTitle">Revisa tu pago de demostración</h3>
+      <div class="demo-payment-panel">
+        <div class="demo-payment-panel__top">
+          <strong id="paymentDemoMethod">Izipay · Tarjeta</strong>
+          <span>DEMO</span>
+        </div>
+        <p id="paymentDemoDetails" class="text-muted mt-8"></p>
+        <div class="demo-payment-panel__amount">
+          <span>Estimado de tours (sin tasas)</span>
+          <strong id="paymentDemoAmount">Por confirmar</strong>
+        </div>
+        <p class="demo-payment-estimate-note">Referencia calculada con tarifas “desde”. No es un importe de cobro ni incluye tasas o entradas.</p>
+      </div>
+      <p class="payment-demo-safety" id="paymentDemoMessage" role="status" aria-live="polite">
+        No ingreses datos reales. Esta pantalla no se conecta a un banco ni envía información.
+      </p>
+      <button class="btn btn-gold btn-block mt-16" id="btnSimulatePayment" type="button">Simular pago</button>
+      <a class="btn btn-whatsapp btn-block mt-16" id="btnWhatsappModal" href="#" target="_blank" rel="noopener noreferrer" hidden>Consultar una reserva real por WhatsApp</a>
+      <button class="btn btn-outline btn-block mt-8" id="btnCerrarModal" type="button">Volver al formulario</button>
+    </div>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="app.js?v=3"></script>
+</body>
+
+</html>
